@@ -1,0 +1,386 @@
+/* 1. General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* 2. Header */
+header {
+    background-color: #263b5e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+/* 3. Navigation bar */
+nav {
+    background-color: #172944;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+/* 4. Main sections */
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #263b5e;
+    margin-bottom: 15px;
+}
+
+/* 5. Buttons */
+button {
+    background-color: #263b5e;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin: 8px 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #4169a1;
+}
+
+/* 6. Food menu */
+#foodItems {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/*.food-card {
+    background-color: #f4f6f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    width: 200px;
+    text-align: center;
+}*/
+.food-card {
+    width: 220px;
+    background-color: white;
+    border-radius: 12px;
+    padding: 12px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.food-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.food-card h3 {
+    color: #263b5e;
+    margin-bottom: 8px;
+}
+
+.food-card p {
+    margin-bottom: 10px;
+}
+
+/* 7. Shopping cart */
+#cart {
+    margin-top: 15px;
+    padding: 15px;
+    background-color: #f4f6f9;
+    border-radius: 8px;
+}
+
+#cart p {
+    margin: 8px 0;
+}
+
+/* 8. Footer */
+footer {
+    background-color: #263b5e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* 9. Responsive design */
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 8px;
+    }
+
+    #foodItems {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .food-card {
+        width: 90%;
+    }
+}
+/* Search box */
+
+input[type="text"] {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    margin: 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+/* Cart items */
+
+.cart-item {
+    background-color: #f4f6f9;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+.cart-item span {
+    font-weight: bold;
+    margin: 0 10px;
+}
+/* ===== MODERN WEBSITE DESIGN ===== */
+
+body {
+    background-color: #fffaf3;
+    color: #35251d;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+
+header {
+    background: #39251f;
+    padding: 25px;
+    color: white;
+}
+
+/* Navigation */
+
+nav {
+    background: #503329;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    display: inline-block;
+    padding: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffad42;
+    transform: translateY(-2px);
+}
+
+/* Hero banner */
+
+.hero {
+    min-height: 350px;
+    margin: 20px;
+    padding: 50px 30px;
+    display: flex;
+    align-items: center;
+    border-radius: 18px;
+    color: white;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(30, 20, 15, 0.85),
+            rgba(30, 20, 15, 0.2)
+        ),
+        url("images/chicken-biryani.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero-tag {
+    color: #ffbd59;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 15px 0;
+    color: white;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.order-btn {
+    display: inline-block;
+    background: #f28c28;
+    color: white;
+    padding: 13px 22px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.order-btn:hover {
+    background: #d96c12;
+    transform: scale(1.05);
+}
+
+/* Categories */
+
+.categories {
+    text-align: center;
+}
+
+.category-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.category-list button {
+    background: #fff0dc;
+    color: #75421f;
+    border: 1px solid #f0c99b;
+    border-radius: 25px;
+    padding: 12px 22px;
+}
+
+.category-list button:hover {
+    background: #f28c28;
+    color: white;
+}
+
+/* Food cards */
+
+#foodItems {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(210px, 1fr));
+    gap: 22px;
+}
+
+.food-card {
+    width: 100%;
+    background: white;
+    border-radius: 15px;
+    padding: 12px;
+    transition: 0.3s;
+    border: 1px solid #f1e5d8;
+}
+
+.food-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(80, 45, 20, 0.15);
+}
+
+.food-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+}
+
+.food-card h3 {
+    margin: 12px 0;
+    color: #493025;
+}
+
+.food-card p {
+    color: #e07820;
+    font-weight: bold;
+}
+
+.food-card button {
+    width: 100%;
+    background: #f28c28;
+    border-radius: 8px;
+}
+
+.food-card button:hover {
+    background: #c96815;
+}
+
+/* Cart */
+
+#cart {
+    background: #fff5e9;
+    border: 1px solid #f0d7bd;
+    border-radius: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+
+    .hero {
+        min-height: 280px;
+        padding: 25px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .category-list {
+        gap: 6px;
+    }
+
+    .category-list button {
+        padding: 9px 13px;
+    }
+}
+body {
+    background-color: #FFFDD0;
+    color: #49352D;
+}
